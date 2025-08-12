@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "",
+"RedirectUrl": "",
+"LaunchCommand": "",
+"WorkingDirectory": "C:\\Users\\muham\\OneDrive\\Desktop\\@@@Developer CV  - projects\\P-Backend\\ExpenseBudgetTracker\\ExpenseBudgetTracker",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

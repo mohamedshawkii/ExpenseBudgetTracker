@@ -1,0 +1,6 @@
+@ExpenseBudgetTracker_HostAddress = http://localhost:5115
+
+GET {{ExpenseBudgetTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
